@@ -6,8 +6,7 @@
 
 ### ภาษาอังกฤษ
 
-- **Data owner:** (วางนิยามภาษาอังกฤษจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary) ตรงนี้)
-- **Data controller:** (วางนิยามภาษาอังกฤษจาก [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary) ตรงนี้ ถ้าไม่มีให้ลบบรรทัดนี้)
+- An entity that collects or creates PII
 
 ## นิยามตามแหล่งอื่น (NIST) ⛅
 
