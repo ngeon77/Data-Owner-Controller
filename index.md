@@ -2,19 +2,19 @@
 
 ## Data owner / Data controller
 
-## นิยามตาม CISSP 🐑
+## นิยามตาม CISSP 
 
 ### ภาษาอังกฤษ
 
 - An entity that collects or creates PII
 
-## นิยามตามแหล่งอื่น (NIST) ⛅
+## นิยามตามแหล่งอื่น (NIST) 
 
 ### ภาษาอังกฤษ
 
 - Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.
 
-## นิยามตามคำแปล AI Claude ⚙️
+## นิยามตามคำแปล AI Claude 
 
 ### คำแปลของนิยามตาม CISSP
 
