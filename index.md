@@ -42,10 +42,3 @@
 ### Data controller: บริษัทที่เก็บข้อมูลลูกค้า
 
 บริษัทเป็นผู้ตัดสินใจว่าจะเก็บข้อมูลลูกค้าไปเพื่ออะไรและใช้อย่างไร ถ้าบริษัทใช้ผู้ให้บริการ Cloud เก็บข้อมูล ผู้ให้บริการนั้นเป็น Data processor ที่ประมวลผลตามคำสั่งของบริษัท
-
-
-## แหล่งอ้างอิง
-
-- [CISSP Glossary](https://www.isc2.org/certifications/cissp/cissp-student-glossary)
-- [NIST Glossary: Information Owner](https://csrc.nist.gov/glossary/term/information_owner)
-- [Infosec Institute: Data and system ownership in the CISSP exam](https://infosecinstitute.com/resources/cissp/data-and-system-ownership/)
