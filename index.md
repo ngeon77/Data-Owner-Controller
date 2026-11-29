@@ -13,7 +13,7 @@
 
 ### ภาษาอังกฤษ
 
-- **Information Owner** (คำที่ใกล้เคียง Data owner ที่สุดใน NIST): (วางนิยามภาษาอังกฤษจาก [NIST CSRC Glossary](https://csrc.nist.gov/glossary/term/information_owner) ตรงนี้)
+- Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.
 
 ## นิยามตามคำแปล AI Claude ⚙️
 
