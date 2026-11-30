@@ -1,6 +1,6 @@
 # Ngeonpetch Dechma
 
-## Data owner / Data controller
+## Data owner,Data controller
 
 ## นิยามตาม CISSP 
 
